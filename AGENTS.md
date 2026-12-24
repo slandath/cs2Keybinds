@@ -1,3 +1,5 @@
+> House rules, file template, and project layout contract: [ORGANIZATION.md](/Users/tomslanda/Projects/ORGANIZATION.md)
+
 # cs2Keybinds — static Counter-Strike 2 buy-bind generator page
 
 Single static page (no framework, no build): generates buy keybinds.
